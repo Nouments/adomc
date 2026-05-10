@@ -1,0 +1,15 @@
+name,category,manufacturer,model,price,monthly_cost,throughput_mbps,coverage_km2,coverage_radius_km,max_clients,max_distance_km,ports,omni,source
+Starlink Mini,BACKHAUL,Starlink,Mini,599,50,100,0,,,0,1,false,https://www.starlink.com/
+Starlink Standard,BACKHAUL,Starlink,Standard,499,75,250,0,,,0,1,false,https://www.starlink.com/
+Fiber 1 Gbps,BACKHAUL,Fiber,ONU-1G,300,120,1000,0,,,0,2,false,https://example.com/fiber
+LTE Backup,BACKHAUL,Generic,LTE-Backup,180,35,150,0,,,0,1,false,https://example.com/lte
+MikroTik CCR2216,CORE,MikroTik,CCR2216-1G-12S,1799,0,15000,0,,,0,12,false,https://mikrotik.com/
+Cisco Catalyst 9500,CORE,Cisco,C9500-24X,6200,0,20000,0,,,0,24,false,https://www.cisco.com/
+Juniper MX204,CORE,Juniper,MX204,8900,0,40000,0,,,0,8,false,https://www.juniper.net/
+Ubiquiti airFiber 5XHD,PTP,Ubiquiti,airFiber-5XHD,699,0,5000,0,,,50,2,false,https://ui.com/
+Cambium Force 300-25,PTP,Cambium,Force-300-25,320,0,250,0,,,25,2,false,https://www.cambiumnetworks.com/
+Siklu EtherHaul 600T,PTP,Siklu,EtherHaul-600T,2400,0,10000,0,,,60,2,false,https://siklu.com/
+MikroTik hAP ax3,AP,MikroTik,hAP-ax3,149,0,1000,0,0.20,100,5,true,https://mikrotik.com/
+Ubiquiti UniFi U6 Lite,AP,Ubiquiti,U6-Lite,129,0,1500,0,0.22,120,1,true,https://ui.com/
+Aruba AP-505,AP,HPE Aruba,AP-505,329,0,2400,0,0.28,180,1,true,https://www.arubanetworks.com/
+Huawei AirEngine 5761-11,AP,Huawei,AirEngine-5761-11,420,0,3000,0,0.30,200,1,true,https://e.huawei.com/

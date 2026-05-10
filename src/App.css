@@ -1,0 +1,380 @@
+.app-shell {
+  position: relative;
+  min-height: 100vh;
+  padding: 32px 20px 56px;
+}
+
+.app-shell::before,
+.app-shell::after {
+  content: '';
+  position: fixed;
+  inset: auto;
+  width: 28rem;
+  height: 28rem;
+  border-radius: 999px;
+  pointer-events: none;
+  filter: blur(20px);
+  opacity: 0.35;
+  z-index: -1;
+}
+
+.app-shell::before {
+  top: -8rem;
+  right: -8rem;
+  background: radial-gradient(circle, rgba(96, 165, 250, 0.7), transparent 62%);
+}
+
+.app-shell::after {
+  left: -10rem;
+  bottom: -10rem;
+  background: radial-gradient(circle, rgba(167, 139, 250, 0.6), transparent 62%);
+}
+
+.app-hero,
+.planner-intro,
+.planner-panel,
+.planner-summary,
+.planner-card,
+.metric-card {
+  backdrop-filter: blur(18px);
+}
+
+.app-hero {
+  max-width: 1280px;
+  margin: 0 auto 28px;
+  padding: 30px;
+  border-radius: 32px;
+  background:
+    linear-gradient(135deg, rgba(15, 23, 42, 0.94), rgba(15, 23, 42, 0.72)),
+    radial-gradient(circle at top right, rgba(59, 130, 246, 0.25), transparent 35%),
+    radial-gradient(circle at bottom left, rgba(167, 139, 250, 0.18), transparent 28%);
+  border: 1px solid rgba(226, 232, 240, 0.1);
+  box-shadow:
+    0 30px 90px rgba(2, 6, 23, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  display: grid;
+  grid-template-columns: 1.45fr 0.9fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.hero-copy-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100%;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(191, 219, 254, 0.82);
+}
+
+.app-hero h1 {
+  margin: 0 0 14px;
+  max-width: 14ch;
+  font-size: clamp(2.4rem, 5vw, 4.9rem);
+  line-height: 0.98;
+  color: #f8fafc;
+}
+
+.hero-copy {
+  max-width: 70ch;
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgba(226, 232, 240, 0.84);
+}
+
+.hero-highlights {
+  margin-top: 20px;
+}
+
+.hero-highlights .MuiChip-root {
+  padding-inline: 6px;
+  background: rgba(15, 23, 42, 0.52);
+}
+
+.hero-pill {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.52);
+  border: 1px solid rgba(226, 232, 240, 0.12);
+  color: #f8fafc;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+
+.hero-preview {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px;
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.5));
+  border: 1px solid rgba(226, 232, 240, 0.1);
+}
+
+.hero-preview-top {
+  display: grid;
+  gap: 8px;
+}
+
+.preview-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 18px;
+  border-radius: 20px;
+  background: rgba(2, 6, 23, 0.34);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.preview-stat span {
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(148, 163, 184, 0.95);
+}
+
+.preview-stat strong {
+  font-size: 1.05rem;
+  color: #f8fafc;
+}
+
+.planner-shell {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.planner-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(320px, 0.78fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.planner-main,
+.planner-aside {
+  min-width: 0;
+}
+
+.planner-aside {
+  position: sticky;
+  top: 20px;
+}
+
+.planner-intro,
+.planner-panel,
+.planner-summary,
+.planner-card,
+.metric-card {
+  border-radius: 28px !important;
+  background: rgba(8, 15, 32, 0.64) !important;
+  border: 1px solid rgba(226, 232, 240, 0.1) !important;
+  box-shadow:
+    0 20px 70px rgba(2, 6, 23, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.planner-intro,
+.planner-panel,
+.planner-summary {
+  padding: 24px;
+}
+
+.planner-card .MuiCardContent-root,
+.metric-card .MuiCardContent-root {
+  padding: 22px;
+}
+
+.planner-card .MuiCardContent-root {
+  display: block;
+}
+
+.planner-card {
+  overflow: hidden;
+}
+
+.planner-card .MuiTypography-h6,
+.planner-summary .MuiTypography-h6 {
+  font-size: 1.08rem;
+}
+
+.hero-actions {
+  align-items: center;
+}
+
+.metric-card {
+  height: 100%;
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(96, 165, 250, 0.36) !important;
+  box-shadow:
+    0 22px 60px rgba(2, 6, 23, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.metric-card h5 {
+  font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+  line-height: 1.12;
+  word-break: break-word;
+}
+
+.metric-card-neutral {
+  border-color: rgba(226, 232, 240, 0.1) !important;
+}
+
+.metric-card-success {
+  border-color: rgba(52, 211, 153, 0.28) !important;
+}
+
+.metric-card-warning {
+  border-color: rgba(251, 191, 36, 0.3) !important;
+}
+
+.metric-card-danger {
+  border-color: rgba(251, 113, 133, 0.28) !important;
+}
+
+.planner-panel {
+  overflow: hidden;
+}
+
+.planner-table-panel {
+  padding-bottom: 18px;
+}
+
+.chart-empty {
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 22px;
+  background: rgba(2, 6, 23, 0.26);
+  border: 1px dashed rgba(226, 232, 240, 0.16);
+}
+
+.pareto-svg,
+.deployment-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 22px;
+}
+
+.planner-summary {
+  display: grid;
+  gap: 18px;
+}
+
+.warning-box {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 14px;
+  align-items: start;
+  padding: 16px;
+  border-radius: 22px;
+  background: rgba(2, 6, 23, 0.3);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.warning-box[data-state='danger'] {
+  border-color: rgba(251, 113, 133, 0.3);
+  background: rgba(127, 29, 29, 0.16);
+}
+
+.warning-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(96, 165, 250, 0.18);
+  color: #bfdbfe;
+  font-weight: 800;
+}
+
+.planner-panel .MuiTableContainer-root {
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(226, 232, 240, 0.08);
+}
+
+.planner-panel .MuiTable-root {
+  background: rgba(2, 6, 23, 0.22);
+}
+
+.planner-panel .MuiTableHead-root .MuiTableCell-root {
+  background: rgba(15, 23, 42, 0.76);
+  color: #f8fafc;
+}
+
+.planner-panel .MuiTableBody-root .MuiTableRow-root:hover {
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.planner-panel .MuiTableCell-root {
+  padding-block: 14px;
+}
+
+@media (max-width: 1180px) {
+  .app-hero,
+  .planner-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .planner-aside {
+    position: static;
+  }
+
+  .app-hero h1 {
+    max-width: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 16px 12px 40px;
+  }
+
+  .app-hero {
+    padding: 18px;
+    border-radius: 24px;
+  }
+
+  .hero-preview,
+  .planner-intro,
+  .planner-panel,
+  .planner-summary,
+  .planner-card,
+  .metric-card {
+    border-radius: 22px !important;
+  }
+
+  .planner-intro,
+  .planner-panel,
+  .planner-summary {
+    padding: 18px;
+  }
+
+  .planner-card .MuiCardContent-root,
+  .metric-card .MuiCardContent-root {
+    padding: 18px;
+  }
+
+  .warning-box {
+    padding: 14px;
+  }
+}
